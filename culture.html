@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture & Cuisine | TN Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .culture-card-wide {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 6rem;
+            align-items: center;
+        }
+
+        .culture-card-wide:nth-child(even) {
+            direction: rtl;
+        }
+
+        .culture-card-wide:nth-child(even) .culture-text {
+            direction: ltr;
+        }
+
+        .culture-img-wrapper {
+            position: relative;
+        }
+
+        .culture-img-wrapper img {
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-hover);
+            height: 500px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .food-card img {
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .food-card .content {
+            padding: 1.5rem;
+        }
+
+        .food-card h4 {
+            margin-bottom: 0.5rem;
+            color: var(--color-primary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-dharmachakra"></i>
+                    TN EXPLORER
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="districts.html">Districts</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="itinerary.html">Logistics</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero"
+            style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/culture_hero.jpg');">
+            <div class="container">
+                <h1>Culture & Heritage</h1>
+                <p>Immerse yourself in a civilization that spans three millennia.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <!-- Art & Dance -->
+                <div class="culture-card-wide">
+                    <div class="culture-img-wrapper">
+                        <img src="images/bharatanatyam_dance.jpg" alt="Bharatanatyam">
+                    </div>
+                    <div class="culture-text">
+                        <span class="sub-title">Classical Arts</span>
+                        <h2>Bharatanatyam</h2>
+                        <p>One of the oldest classical dance forms in India, Bharatanatyam originated in the temples of
+                            Tamil Nadu. It is a harmonious blend of Bhav (expression), Rag (music), and Taal (rhythm).
+                        </p>
+                        <p>Experience live performances at the Natyanjali Festival in Chidambaram or during the December
+                            Music Season in Chennai.</p>
+                    </div>
+                </div>
+
+                <!-- Festivals -->
+                <div class="culture-card-wide">
+                    <div class="culture-img-wrapper">
+                        <img src="images/pongal_cooking.jpg" alt="Pongal Festival"
+                            style="height: 500px; object-fit: cover; width: 100%;">
+                    </div>
+                    <div class="culture-text">
+                        <span class="sub-title">Festivals</span>
+                        <h2>Pongal: The Harvest Festival</h2>
+                        <p>Pongal is the most significant festival of Tamil Nadu, celebrated over four days to thank the
+                            Sun God and nature for a bountiful harvest.</p>
+                        <p>The traditional cooking of 'Pongal' (sweet rice) in earthen pots under the open sky is a
+                            sight to behold, accompanied by the joyous shout of "Pongalo Pongal!"</p>
+                    </div>
+                </div>
+
+                <!-- Cuisine Section -->
+                <div class="section-title text-center" style="margin-top: 4rem;">
+                    <span class="sub-title">Culinary Journey</span>
+                    <h2>Tastes of Tamil Nadu</h2>
+                    <p>From the spicy Chettinad curries to the comforting filter coffee.</p>
+                </div>
+
+                <div class="food-grid">
+                    <div class="food-card">
+                        <img src="images/thali_meal.jpg" alt="Traditional Thali">
+                        <div class="content">
+                            <h4>Banana Leaf Meal</h4>
+                            <p>The quintessential Tamil dining experience, featuring rice, sambar, rasam, and a variety
+                                of vegetable kootus served on a fresh leaf.</p>
+                        </div>
+                    </div>
+                    <div class="food-card">
+                        <img src="images/masala_dosa.jpg" alt="Dosa and Idli">
+                        <div class="content">
+                            <h4>Idli & Dosa</h4>
+                            <p>Global favorites. Fermented rice and lentil crepes/cakes served with fresh coconut
+                                chutney and spicy sambar.</p>
+                        </div>
+                    </div>
+                    <div class="food-card">
+                        <img src="images/filter_coffee.jpg" alt="Filter Coffee">
+                        <div class="content">
+                            <h4>Filter Kaapi</h4>
+                            <p>The soul of Tamil Nadu. Strong decoction mixed with frothed milk, served in a traditional
+                                brass dabrah and tumbler.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer same as index.html -->
+</body>
+
+</html>

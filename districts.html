@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Districts of Tamil Nadu | TN Explorer
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+  <style>
+   .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.6rem 1.5rem;
+            border: 1px solid #cbd5e0;
+            background: white;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+        }
+
+        .filter-btn.active {
+            background: var(--color-primary);
+            color: white;
+            border-color: var(--color-primary);
+        }
+  </style>
+ </head>
+ <body>
+  <!-- Header Navigation -->
+  <header>
+   <div class="container">
+    <nav>
+     <div class="logo">
+      <i class="fas fa-dharmachakra">
+      </i>
+      TN EXPLORER
+     </div>
+     <ul class="nav-links">
+      <li>
+       <a href="index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="explore.html">
+        Explore
+       </a>
+      </li>
+      <li>
+       <a href="districts.html">
+        Districts
+       </a>
+      </li>
+      <li>
+       <a href="culture.html">
+        Culture
+       </a>
+      </li>
+      <li>
+       <a href="itinerary.html">
+        Logistics
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/hero_banner.jpg');">
+    <div class="container">
+     <h1>
+      Discover Districts
+     </h1>
+     <p>
+      Exploring 38 districts of heritage, nature, and coastal beauty.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">
+       All Regions
+      </button>
+      <button class="filter-btn" data-filter="central">
+       Central
+      </button>
+      <button class="filter-btn" data-filter="west">
+       Western
+      </button>
+      <button class="filter-btn" data-filter="south">
+       Southern
+      </button>
+      <button class="filter-btn" data-filter="north">
+       Northern
+      </button>
+     </div>
+     <div class="district-grid" id="districtGrid">
+      <!-- NORTHERN REGION -->
+      <div class="district-card" data-region="north">
+       <img alt="Chennai" src="images/marina_beach.jpg"/>
+       <div class="district-info">
+        <h3>
+         Chennai
+        </h3>
+        <p>
+         The Gateway to the South, famous for Marina Beach and Kapaleeshwarar Temple.
+        </p>
+        <a class="btn-text" href="chennai.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="north">
+       <img alt="Kanchipuram" src="images/Kailasanathar_Temple,_Kanchipuram.jpeg"/>
+       <div class="district-info">
+        <h3>
+         Kanchipuram
+        </h3>
+        <p>
+         The City of Thousand Temples, world-renowned for exquisite silk sarees.
+        </p>
+        <a class="btn-text" href="kanchipuram.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="north">
+       <img alt="Vellore" src="images/Vellore_Fort.jpg"/>
+       <div class="district-info">
+        <h3>
+         Vellore
+        </h3>
+        <p>
+         Known for the Golden Temple, historic Vellore Fort, and Ambur Biryani.
+        </p>
+        <a class="btn-text" href="vellore.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="north">
+       <img alt="Tiruvannamalai" src="images/Thiruvannamalai,_Arunachalesvara_Temple,_Annamalaiyar_Temple,_Panoramic_view,_India.jpg"/>
+       <div class="district-info">
+        <h3>
+         Tiruvannamalai
+        </h3>
+        <p>
+         A spiritual hub home to the vast Annamalaiyar Temple and many ashrams.
+        </p>
+        <a class="btn-text" href="tiruvannamalai.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="north">
+       <img alt="Tiruvallur" src="images/Tiruvallur_Temple.jpg"/>
+       <div class="district-info">
+        <h3>
+         Tiruvallur
+        </h3>
+        <p>
+         Industrially developed district featuring Pulicat backwaters and temples.
+        </p>
+        <a class="btn-text" href="tiruvallur.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="north">
+       <img alt="Ranipet" src="images/Vellore_Fort.jpg"/>
+       <div class="district-info">
+        <h3>
+         Ranipet
+        </h3>
+        <p>
+         An industrial hub emerging as a leader in leather industries.
+        </p>
+        <a class="btn-text" href="ranipet.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="north">
+       <img alt="Tirupattur" src="images/Yelagiri_Hill.jpg"/>
+       <div class="district-info">
+        <h3>
+         Tirupattur
+        </h3>
+        <p>
+         Newly formed district known for its pleasant climate and hills.
+        </p>
+        <a class="btn-text" href="tirupattur.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="north">
+       <img alt="Chengalpattu" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Chengalpattu
+        </h3>
+        <p>
+         Industrial growth center, gateway to Mahabalipuram's heritage.
+        </p>
+        <a class="btn-text" href="chengalpattu.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <!-- CENTRAL REGION -->
+      <div class="district-card" data-region="central">
+       <img alt="Thanjavur" src="images/temple_thanjavur.jpg"/>
+       <div class="district-info">
+        <h3>
+         Thanjavur
+        </h3>
+        <p>
+         The Rice Bowl of Tamil Nadu, famous for the Big Temple and Tanjore paintings.
+        </p>
+        <a class="btn-text" href="thanjavur.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Trichy" src="images/temple_thanjavur.jpg"/>
+       <div class="district-info">
+        <h3>
+         Tiruchirappalli
+        </h3>
+        <p>
+         Known for the Rockfort Temple and the ancient Srirangam Ranganathaswamy Temple.
+        </p>
+        <a class="btn-text" href="tiruchirappalli.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Nagapattinam" src="images/coast.jpg"/>
+       <div class="district-info">
+        <h3>
+         Nagapattinam
+        </h3>
+        <p>
+         A coastal pilgrimage center with Velankanni Church and Nagore Dargah.
+        </p>
+        <a class="btn-text" href="nagapattinam.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Mayiladuthurai" src="images/temple_thanjavur.jpg"/>
+       <div class="district-info">
+        <h3>
+         Mayiladuthurai
+        </h3>
+        <p>
+         Home to the historic Mayuranathaswami Temple and the Kaveri River bank.
+        </p>
+        <a class="btn-text" href="mayiladuthurai.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Tiruvarur" src="images/temple_thanjavur.jpg"/>
+       <div class="district-info">
+        <h3>
+         Tiruvarur
+        </h3>
+        <p>
+         Known for the Thyagaraja Temple and the largest temple chariot in Asia.
+        </p>
+        <a class="btn-text" href="tiruvarur.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Pudukkottai" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Pudukkottai
+        </h3>
+        <p>
+         A land of historical caves and temples, including the rock-cut Sittannavasal.
+        </p>
+        <a class="btn-text" href="pudukkottai.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Ariyalur" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Ariyalur
+        </h3>
+        <p>
+         Known for its fossil-rich land and massive limestone reserves.
+        </p>
+        <a class="btn-text" href="ariyalur.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Perambalur" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Perambalur
+        </h3>
+        <p>
+         An agricultural hub with scenic hills and the Ranjankudi Fort.
+        </p>
+        <a class="btn-text" href="perambalur.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Cuddalore" src="images/coast.jpg"/>
+       <div class="district-info">
+        <h3>
+         Cuddalore
+        </h3>
+        <p>
+         Famous for Silver Beach and the ancient Chidambaram Nataraja Temple.
+        </p>
+        <a class="btn-text" href="cuddalore.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Viluppuram" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Viluppuram
+        </h3>
+        <p>
+         Home to the massive Gingee Fort, often called 'Troy of the East'.
+        </p>
+        <a class="btn-text" href="viluppuram.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="central">
+       <img alt="Kallakurichi" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Kallakurichi
+        </h3>
+        <p>
+         Newly formed district known for its diverse agricultural produce.
+        </p>
+        <a class="btn-text" href="kallakurichi.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <!-- WESTERN REGION -->
+      <div class="district-card" data-region="west">
+       <img alt="Nilgiris" src="images/ooty_lake.jpg"/>
+       <div class="district-info">
+        <h3>
+         Nilgiris
+        </h3>
+        <p>
+         Land of misty hills, tea gardens, and the world-famous hill station Ooty.
+        </p>
+        <a class="btn-text" href="nilgiris.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="west">
+       <img alt="Coimbatore" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Coimbatore
+        </h3>
+        <p>
+         The Manchester of South India, famous for textiles and Isha Yoga Center.
+        </p>
+        <a class="btn-text" href="coimbatore.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="west">
+       <img alt="Salem" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Salem
+        </h3>
+        <p>
+         The Mango City, home to the Yercaud hill station and vast steel plants.
+        </p>
+        <a class="btn-text" href="salem.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="west">
+       <img alt="Erode" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Erode
+        </h3>
+        <p>
+         A major producer of turmeric and diverse textile products.
+        </p>
+        <a class="btn-text" href="erode.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="west">
+       <img alt="Tiruppur" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Tiruppur
+        </h3>
+        <p>
+         Knitwear Capital of India, powering the nation's textile exports.
+        </p>
+        <a class="btn-text" href="tiruppur.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="west">
+       <img alt="Karur" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Karur
+        </h3>
+        <p>
+         Major exporter of home textiles and the coach-building capital of India.
+        </p>
+        <a class="btn-text" href="karur.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="west">
+       <img alt="Namakkal" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Namakkal
+        </h3>
+        <p>
+         Known for its egg production and heavy vehicle body building industry.
+        </p>
+        <a class="btn-text" href="namakkal.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="west">
+       <img alt="Dharmapuri" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Dharmapuri
+        </h3>
+        <p>
+         Home to the stunning Hogenakkal Falls and rich mango cultivation.
+        </p>
+        <a class="btn-text" href="dharmapuri.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="west">
+       <img alt="Krishnagiri" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Krishnagiri
+        </h3>
+        <p>
+         Famous for mangoes and historical sites like the Krishnagiri Fort.
+        </p>
+        <a class="btn-text" href="krishnagiri.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <!-- SOUTHERN REGION -->
+      <div class="district-card" data-region="south">
+       <img alt="Madurai" src="images/meenakshi_temple.jpg"/>
+       <div class="district-info">
+        <h3>
+         Madurai
+        </h3>
+        <p>
+         The Cultural Capital of Tamil Nadu, home to the Meenakshi Temple.
+        </p>
+        <a class="btn-text" href="madurai.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Kanyakumari" src="images/vivekananda_rock.jpg"/>
+       <div class="district-info">
+        <h3>
+         Kanyakumari
+        </h3>
+        <p>
+         Triple sea junction at mainland India's edge with iconic rock memorial.
+        </p>
+        <a class="btn-text" href="kanyakumari.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Dindigul" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Dindigul
+        </h3>
+        <p>
+         Renowned for the Kodaikanal hill station and GI-tagged Dindigul Locks.
+        </p>
+        <a class="btn-text" href="dindigul.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Ramanathapuram" src="images/temple_thanjavur.jpg"/>
+       <div class="district-info">
+        <h3>
+         Ramanathapuram
+        </h3>
+        <p>
+         Hub for pilgrims visiting the holy island town of Rameswaram.
+        </p>
+        <a class="btn-text" href="ramanathapuram.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Tirunelveli" src="images/temple_thanjavur.jpg"/>
+       <div class="district-info">
+        <h3>
+         Tirunelveli
+        </h3>
+        <p>
+         Historic city on Thamirabarani banks, famous for its temples and Halwa.
+        </p>
+        <a class="btn-text" href="tirunelveli.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Thoothukudi" src="images/coast.jpg"/>
+       <div class="district-info">
+        <h3>
+         Thoothukudi
+        </h3>
+        <p>
+         A major port city known for salt production and pearl fishing.
+        </p>
+        <a class="btn-text" href="thoothukudi.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Sivaganga" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Sivaganga
+        </h3>
+        <p>
+         Known for Chettinad architecture, vibrant culture, and distinct cuisine.
+        </p>
+        <a class="btn-text" href="sivaganga.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Virudhunagar" src="images/heritage.jpg"/>
+       <div class="district-info">
+        <h3>
+         Virudhunagar
+        </h3>
+        <p>
+         A hub for fireworks and matchsticks, often called 'Little Japan'.
+        </p>
+        <a class="btn-text" href="virudhunagar.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Theni" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Theni
+        </h3>
+        <p>
+         A scenic district with western ghats, lush valleys, and cardamom estates.
+        </p>
+        <a class="btn-text" href="theni.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+      <div class="district-card" data-region="south">
+       <img alt="Tenkasi" src="images/hill_station.jpg"/>
+       <div class="district-info">
+        <h3>
+         Tenkasi
+        </h3>
+        <p>
+         Newly formed district famous for the Courtallam waterfalls and Kasi Temple.
+        </p>
+        <a class="btn-text" href="tenkasi.html">
+         View Details
+         <i class="fas fa-arrow-right">
+         </i>
+        </a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- Footer same as index.html -->
+  <script>
+   const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = document.querySelectorAll('.district-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active state
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                cards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-region') === filter) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeInUp 0.5s ease forwards';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+  </script>
+ </body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Madurai - The Temple City | TN Explorer
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+  <style>
+   .place-content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+        }
+
+        .logistics-card {
+            background-color: var(--color-white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            position: sticky;
+            top: 120px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .info-row i {
+            color: var(--color-primary);
+            font-size: 1.2rem;
+            width: 25px;
+        }
+
+        .info-row div h5 {
+            margin: 0;
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: #718096;
+        }
+
+        .info-row div p {
+            margin: 0;
+            font-weight: 600;
+            color: var(--color-text-head);
+        }
+
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin: 3rem 0;
+        }
+
+        .image-gallery img {
+            border-radius: var(--border-radius);
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .image-gallery img:hover {
+            transform: scale(1.02);
+        }
+
+        .nearby-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .nearby-card img {
+            height: 150px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+        }
+
+        .nearby-card h4 {
+            font-size: 1rem;
+            margin-top: 0.5rem;
+        }
+  </style>
+ </head>
+ <body>
+  <!-- Header Navigation -->
+  <header>
+   <div class="container">
+    <nav>
+     <div class="logo">
+      <i class="fas fa-dharmachakra">
+      </i>
+      TN EXPLORER
+     </div>
+     <ul class="nav-links">
+      <li>
+       <a href="index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="explore.html">
+        Explore
+       </a>
+      </li>
+      <li>
+       <a href="districts.html">
+        Districts
+       </a>
+      </li>
+      <li>
+       <a href="culture.html">
+        Culture
+       </a>
+      </li>
+      <li>
+       <a href="itinerary.html">
+        Logistics
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <!-- Place Hero -->
+   <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/hero_banner.jpg');">
+    <div class="container">
+     <span class="badge" style="background: white;">
+      Heritage City
+     </span>
+     <h1>
+      Madurai Meenakshi Amman
+     </h1>
+     <p>
+      An architectural masterpiece and the spiritual pulse of Tamil Nadu.
+     </p>
+    </div>
+   </section>
+   <!-- Place Details -->
+   <section class="section">
+    <div class="container">
+     <div class="place-content-grid">
+      <div class="place-description">
+       <h2>
+        Overview
+       </h2>
+       <p>
+        Madurai, often referred to as the "Athens of the East," is one of the oldest continuously
+                            inhabited cities in the world. At its heart lies the magnificent Meenakshi Amman Temple, a
+                            colossal structure dedicated to Meenakshi (a form of Parvati) and her consort Sundareswarar
+                            (a form of Shiva).
+       </p>
+       <div class="image-gallery">
+        <img alt="Meenakshi Temple" src="images/meenakshi_temple.jpg"/>
+        <img alt="Thirumalai Nayak Palace" src="images/temple_thanjavur.jpg"/>
+       </div>
+       <h2>
+        Cultural Significance
+       </h2>
+       <p>
+        The temple is a classic example of Dravidian architecture, with 14 gopurams (gateway towers),
+                            ranging from 45 to 50 meters in height. The tallest is the southern tower, reaching 51.9
+                            meters (170 ft). The annual Chithirai Festival in April/May celebrates the celestial wedding
+                            of Meenakshi and Sundareswarar, attracting millions of devotees.
+       </p>
+       <h2>
+        Architecture Highlights
+       </h2>
+       <p>
+        The "Aayiram Kaal Mandapam" or the Hall of 1000 Pillars is an architectural marvel where each
+                            pillar is uniquely carved with intricate mythological figures. The musical pillars, which
+                            produce different musical notes when tapped, are a testament to the scientific advancement
+                            of the Pandyan era.
+       </p>
+       <div class="nearby-section">
+        <h3>
+         Nearby Attractions
+        </h3>
+        <div class="nearby-grid">
+         <div class="nearby-card">
+          <img alt="Nayakkar Mahal" src="images/hero_banner.jpg"/>
+          <h4>
+           Nayakkar Mahal
+          </h4>
+         </div>
+         <div class="nearby-card">
+          <img alt="Gandhi Museum" src="images/temple_thanjavur.jpg"/>
+          <h4>
+           Gandhi Museum
+          </h4>
+         </div>
+         <div class="nearby-card">
+          <img alt="Koodal Azhagar Temple" src="images/meenakshi_temple.jpg"/>
+          <h4>
+           Koodal Azhagar
+          </h4>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="place-sidebar">
+       <div class="logistics-card">
+        <h3>
+         Travel Info
+        </h3>
+        <div class="info-row">
+         <i class="fas fa-clock">
+         </i>
+         <div>
+          <h5>
+           Visiting Hours
+          </h5>
+          <p>
+           5:00 AM - 10:00 PM
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-ticket-alt">
+         </i>
+         <div>
+          <h5>
+           Entry Fee
+          </h5>
+          <p>
+           Free (Special Entry: ₹50)
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-user-check">
+         </i>
+         <div>
+          <h5>
+           Dress Code
+          </h5>
+          <p>
+           Strict Traditional
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-camera">
+         </i>
+         <div>
+          <h5>
+           Photography
+          </h5>
+          <p>
+           Restricted Inside
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-sun">
+         </i>
+         <div>
+          <h5>
+           Best Season
+          </h5>
+          <p>
+           October to March
+          </p>
+         </div>
+        </div>
+        <button class="btn btn-primary" style="width: 100%;">
+         Get Directions
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- Footer same as index.html -->
+ </body>
+</html>

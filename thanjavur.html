@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Thanjavur - The Rice Bowl | TN Explorer
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+  <style>
+   .place-content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+        }
+
+        .logistics-card {
+            background-color: var(--color-white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            position: sticky;
+            top: 120px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .info-row i {
+            color: var(--color-primary);
+            font-size: 1.2rem;
+            width: 25px;
+        }
+
+        .info-row div h5 {
+            margin: 0;
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: #718096;
+        }
+
+        .info-row div p {
+            margin: 0;
+            font-weight: 600;
+            color: var(--color-text-head);
+        }
+
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin: 3rem 0;
+        }
+
+        .image-gallery img {
+            border-radius: var(--border-radius);
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .image-gallery img:hover {
+            transform: scale(1.02);
+        }
+
+        .nearby-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .nearby-card img {
+            height: 150px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+        }
+
+        .nearby-card h4 {
+            font-size: 1rem;
+            margin-top: 0.5rem;
+        }
+  </style>
+ </head>
+ <body>
+  <!-- Header Navigation -->
+  <header>
+   <div class="container">
+    <nav>
+     <div class="logo">
+      <i class="fas fa-dharmachakra">
+      </i>
+      TN EXPLORER
+     </div>
+     <ul class="nav-links">
+      <li>
+       <a href="index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="explore.html">
+        Explore
+       </a>
+      </li>
+      <li>
+       <a href="districts.html">
+        Districts
+       </a>
+      </li>
+      <li>
+       <a href="culture.html">
+        Culture
+       </a>
+      </li>
+      <li>
+       <a href="itinerary.html">
+        Logistics
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <!-- Place Hero -->
+   <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/temple_thanjavur.jpg');">
+    <div class="container">
+     <span class="badge" style="background: white;">
+      Chola Heritage
+     </span>
+     <h1>
+      Thanjavur
+     </h1>
+     <p>
+      The cultural capital and the granary of South India.
+     </p>
+    </div>
+   </section>
+   <!-- Place Details -->
+   <section class="section">
+    <div class="container">
+     <div class="place-content-grid">
+      <div class="place-description">
+       <h2>
+        The Big Temple
+       </h2>
+       <p>
+        Thanjavur, formerly Tanjore, is famous for its cultural and architectural heritage. The crown
+                            jewel is the
+        <strong>
+         Brihadeeswarar Temple
+        </strong>
+        , built by Rajaraja Chola I in 1010 AD.
+                            This UNESCO World Heritage site is famous for its 216-feet tall Vimana (tower) and the
+                            massive monolithic Nandi (bull) statue.
+       </p>
+       <div class="image-gallery">
+        <img alt="Brihadeeswarar Temple Exterior" src="images/temple_thanjavur.jpg"/>
+        <img alt="Nandi Statue" src="images/heritage.jpg"/>
+       </div>
+       <h2>
+        Arts and Crafts
+       </h2>
+       <p>
+        Thanjavur is the birthplace of the unique 'Thanjavur Painting' style, characterized by rich,
+                            vivid colors, simple iconic composition, and extensive use of gold leaf. The district is
+                            also famous for the Thalai-yati-bommai (nodding-head dolls) and the Thanjavur Veena, which
+                            is handcrafted from jackfruit wood.
+       </p>
+       <div class="nearby-section">
+        <h3>
+         Nearby Attractions
+        </h3>
+        <div class="nearby-grid">
+         <div class="nearby-card">
+          <img alt="Saraswathi Mahal Library" src="images/heritage.jpg"/>
+          <h4>
+           Maratha Palace
+          </h4>
+         </div>
+         <div class="nearby-card">
+          <img alt="Airavatesvara Temple" src="images/temple_thanjavur.jpg"/>
+          <h4>
+           Darasuram
+          </h4>
+         </div>
+         <div class="nearby-card">
+          <img alt="Schwartz Church" src="images/heritage.jpg"/>
+          <h4>
+           Schwartz Church
+          </h4>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="place-sidebar">
+       <div class="logistics-card">
+        <h3>
+         Travel Info
+        </h3>
+        <div class="info-row">
+         <i class="fas fa-clock">
+         </i>
+         <div>
+          <h5>
+           Visiting Hours
+          </h5>
+          <p>
+           6:00 AM - 12:30 PM, 4:00 PM - 8:30 PM
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-ticket-alt">
+         </i>
+         <div>
+          <h5>
+           Entry Fee
+          </h5>
+          <p>
+           Free (Foreigner: ₹250 as per ASI)
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-user-check">
+         </i>
+         <div>
+          <h5>
+           Dress Code
+          </h5>
+          <p>
+           Traditional attire preferred
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-calendar-alt">
+         </i>
+         <div>
+          <h5>
+           Best Season
+          </h5>
+          <p>
+           October to February
+          </p>
+         </div>
+        </div>
+        <button class="btn btn-primary" style="width: 100%;">
+         Get Directions
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- Footer -->
+  <footer>
+   <div class="container">
+    <div class="footer-grid">
+     <div class="footer-about">
+      <div class="footer-logo">
+       TN EXPLORER
+      </div>
+      <p class="footer-desc">
+       The ultimate guidance portal for tourists exploring the rich heritage, misty
+                        hills, and pristine coastlines of Tamil Nadu, India.
+      </p>
+     </div>
+     <div class="footer-links">
+      <h4>
+       Quick Links
+      </h4>
+      <ul>
+       <li>
+        <a href="index.html">
+         Home
+        </a>
+       </li>
+       <li>
+        <a href="explore.html">
+         Explore
+        </a>
+       </li>
+       <li>
+        <a href="districts.html">
+         Districts
+        </a>
+       </li>
+       <li>
+        <a href="itinerary.html">
+         Itineraries
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-links">
+      <h4>
+       Contact
+      </h4>
+      <ul>
+       <li>
+        <i class="fas fa-envelope">
+        </i>
+        info@tnexplorer.in
+       </li>
+       <li>
+        <i class="fas fa-phone">
+        </i>
+        +91 44 1234 5678
+       </li>
+       <li>
+        <i class="fas fa-map-marker-alt">
+        </i>
+        Thanjavur, Tamil Nadu
+       </li>
+      </ul>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <p>
+      &copy; 2026 Tamil Nadu Tourism Explorer. All rights reserved.
+     </p>
+     <p>
+      Informational Purpose Only | Static Guide
+     </p>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>

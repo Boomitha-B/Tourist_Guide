@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   The Nilgiris - Queen of Hills | TN Explorer
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+  <style>
+   /* Reusing common place styles */
+        .place-content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+        }
+
+        .logistics-card {
+            background-color: var(--color-white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            position: sticky;
+            top: 120px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .info-row i {
+            color: var(--color-primary);
+            font-size: 1.2rem;
+            width: 25px;
+        }
+
+        .info-row div h5 {
+            margin: 0;
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: #718096;
+        }
+
+        .info-row div p {
+            margin: 0;
+            font-weight: 600;
+            color: var(--color-text-head);
+        }
+
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin: 3rem 0;
+        }
+
+        .image-gallery img {
+            border-radius: var(--border-radius);
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .nearby-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .nearby-card img {
+            height: 150px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+        }
+  </style>
+ </head>
+ <body>
+  <header>
+   <div class="container">
+    <nav>
+     <div class="logo">
+      <i class="fas fa-dharmachakra">
+      </i>
+      TN EXPLORER
+     </div>
+     <ul class="nav-links">
+      <li>
+       <a href="index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="explore.html">
+        Explore
+       </a>
+      </li>
+      <li>
+       <a href="districts.html">
+        Districts
+       </a>
+      </li>
+      <li>
+       <a href="culture.html">
+        Culture
+       </a>
+      </li>
+      <li>
+       <a href="itinerary.html">
+        Logistics
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('images/hill_station.jpg');">
+    <div class="container">
+     <span class="badge" style="background: white;">
+      Hill Station
+     </span>
+     <h1>
+      The Nilgiris
+     </h1>
+     <p>
+      A land of blue mountains, mist-covered valleys, and heritage trains.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="place-content-grid">
+      <div class="place-description">
+       <h2>
+        Overview
+       </h2>
+       <p>
+        The Nilgiris district, spanning the Western Ghats, is famous for its stunning landscapes and
+                            tea estates. Ooty (Udhagamandalam) serves as the district headquarters and is one of India's
+                            most popular hill stations. The name 'Nilgiris' or 'Blue Mountains' comes from the Kurunji
+                            flower which blooms once every 12 years and covers the hills in blue.
+       </p>
+       <div class="image-gallery">
+        <img alt="Tea Gardens" src="images/hill_station.jpg"/>
+        <img alt="Ooty Lake" src="images/ooty_lake.jpg"/>
+       </div>
+       <h2>
+        Heritage Toy Train
+       </h2>
+       <p>
+        The **Nilgiri Mountain Railway**, a UNESCO World Heritage site, is a highlight of the
+                            district. This rack-and-pinion railway journey from Mettupalayam to Ooty offers breathtaking
+                            views of tunnels, bridges, and emerald forests as the vintage steam engine chugs up the
+                            steep slopes.
+       </p>
+       <div class="nearby-section">
+        <h3>
+         Nearby Spots
+        </h3>
+        <div class="nearby-grid">
+         <div class="nearby-card">
+          <img alt="Doddabetta Peak" src="images/hill_station.jpg"/>
+          <h4>
+           Doddabetta Peak
+          </h4>
+         </div>
+         <div class="nearby-card">
+          <img alt="Coonoor Tea Gardens" src="images/ooty_lake.jpg"/>
+          <h4>
+           Coonoor
+          </h4>
+         </div>
+         <div class="nearby-card">
+          <img alt="Pykara Lake" src="images/hill_station.jpg"/>
+          <h4>
+           Pykara Falls
+          </h4>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="place-sidebar">
+       <div class="logistics-card">
+        <h3>
+         Travel Info
+        </h3>
+        <div class="info-row">
+         <i class="fas fa-temperature-low">
+         </i>
+         <div>
+          <h5>
+           Climate
+          </h5>
+          <p>
+           10&deg;C - 25&deg;C (Cool/Cold)
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-train">
+         </i>
+         <div>
+          <h5>
+           How to Reach
+          </h5>
+          <p>
+           NMR Train / Coonoor Road
+          </p>
+         </div>
+        </div>
+        <div class="info-row">
+         <i class="fas fa-calendar-check">
+         </i>
+         <div>
+          <h5>
+           Best Season
+          </h5>
+          <p>
+           April - June (Summer)
+          </p>
+         </div>
+        </div>
+        <button class="btn btn-primary" style="width: 100%;">
+         Book Toy Train
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- Footer same as index.html -->
+ </body>
+</html>
